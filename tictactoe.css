@@ -1,0 +1,233 @@
+*{
+    margin: 0%;
+    padding: 0;
+}
+.panel1 {
+    width: 100%;
+    height: 70px;
+    background-color: #593d3b;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    position: fixed;
+    z-index: 1000;
+
+}
+.E1 {
+    height: 45px;
+    width: 120px;
+}
+.E1 button{
+    background-image: url(Gemini_Generated_Image_eyhm6beyhm6beyhm.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 45px;
+    width: 120px;
+    border-radius: 22.5px;
+    border: none;
+    cursor: pointer;
+    outline: none;
+    transition: all 0.2s ease-in-out;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.E1 button:hover {
+  background-color: #e0e0e0;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3); 
+  transform: translateY(-1px);
+  border: 2px solid #C3A995;
+}
+.E1 button:active {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  transform: translateY(0);
+}
+.E2 {
+  height: 45px;
+  width: 1000px;
+  font-size: 50px;
+  font-weight: bold;
+  color: white;
+  text-align: center;
+  padding-bottom: 10px;
+  padding-left: 120px;
+}
+.E3{
+  height: 45px;
+  width: 90px;
+}
+.E3 button{
+  height: 45px;
+  width: 90px;
+  border-radius: 18px;
+  background-color: #6f5e53;
+  color: white;
+  border: none;
+  font-size: 21px;
+  text-align: center;
+  font-weight: bold;
+  transition: all 0.2s ease-in-out;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.E3 button:hover {
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3); 
+  transform: translateY(-1px);
+  border: 2px solid #C3A995;
+}
+.E3 button:active {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  transform: translateY(0);
+}
+.E4 {
+  height: 40px;
+  width: 140px;
+  background-color: #6f5e53;
+  color: white;
+  font-weight: bold;
+  border-radius: 18px;
+  text-align: center;
+  padding-top: px;
+  font-size: 22px;
+}
+.E4 p{
+  padding-top: 8px;
+}
+.body {
+  width: 100%;
+  height: 800px;
+  background-color: #C3A995;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items:flex-start;
+  gap: 0;
+  padding: 0;
+}
+.game {
+  width: 100%;
+  height: 450px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0;
+  margin-bottom: 80px;
+  position: relative;
+}
+.br {
+  width: 100%;
+  height: 130px;
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+}
+.br1 {
+  width: 100%;
+  height: 130px;
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+}
+.br2 {
+  width: 100%;
+  height: 130px;
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  
+}
+.b1 button{
+  width: 130px;
+  height: 130px;
+  background-color: #ab947e;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.3s;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  font-size: 120px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.b2 button{
+  width: 130px;
+  height: 130px;
+  background-color: #8a7968;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.3s;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  font-size: 120px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.b2 button:hover {
+  background-color: #716355;
+  transform: scale(1.0);
+}
+
+.b2 button:active {
+  transform: scale(0.98);
+  background-color: #584d42;
+}
+.b1 button:hover {
+  background-color: #8a7766;
+  transform: scale(1.0);
+}
+
+.b1 button:active {
+  transform: scale(0.98);
+  background-color: #584b40;
+}
+.cong {
+  width: 100%;
+  height: 700px;
+  display: flex;
+  background-color: #C3A995;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  position: fixed;
+  z-index: 20;
+
+
+}
+.congtext {
+  font-size: 70px;
+  color: #593d3b;
+}
+.cong button{
+  width: 120px;
+  height: 60px;
+  font-size: 18px;
+  border-radius: 15px;
+  color: #584d42;
+  background-color: #c59f86;
+  border: 2px solid #593d3b;
+  transition: all 0.2s ease-in-out;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.cong button:hover {
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3); 
+  transform: translateY(-1px);
+}
+.cong button:active {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  transform: translateY(0);
+}
+.hide {
+  display: none;
+}
+.scatter {
+  position: absolute;
+  transition: transform 0.5s ease, opacity 1s ease;
+  z-index: 10; /* Keeps above message */
+}
+
+.disappear {
+  opacity: 0;
+  pointer-events: none;
+}
